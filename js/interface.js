@@ -230,7 +230,8 @@ const {
   getDayHours, labelForDeliveryMode, labelForSchoolSystem, labelForSchoolLevel,
   labelForType, labelForGroupMode, labelForTeachingMode, labelForSyncMode,
   labelForLocationMode, labelForEvaluationMode, aiasSummary, SELECTABLE_TOOLS_DATA,
-  formatCompetencyLabel, defaultSessionTitle, slidersToString, formatCompetencyShortCode
+  formatCompetencyLabel, defaultSessionTitle, slidersToString, formatCompetencyShortCode,
+  activityOutcomeLabels: (activity) => activityOutcomes(activity).map(outcomeLabel)
 });
 
 const {
